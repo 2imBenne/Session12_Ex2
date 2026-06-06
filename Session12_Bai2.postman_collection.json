@@ -1,0 +1,52 @@
+{
+  "info": {
+    "_postman_id": "8f48ad33-77ec-4d76-97e2-c8d5fabc4d5c",
+    "name": "Session12_Bai2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48837555",
+    "_collection_link": "https://go.postman.co/collection/48837555-8f48ad33-77ec-4d76-97e2-c8d5fabc4d5c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GetAll",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/courses",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "courses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetById - Error",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/courses/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "courses",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
